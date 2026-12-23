@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & file biên dịch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File biến môi trường (chứa secret key, DB password...)
+.env
+
+# Generated experiment data and checkpoints
+artifacts/
+runs/
+debug_results/
+
+# Datasets & processed data
+*.csv
+*.npz
+*.npy
+*.parquet
+*.pkl
+
+# Model checkpoints & archives
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar.gz
+
